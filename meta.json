@@ -1,0 +1,9 @@
+{
+  "id": "page-feedback",
+  "name": "Page Feedback",
+  "version": "1.1.0",
+  "author": "Oliver Weinhold",
+  "description": "Adds a like button or a \"Was this page helpful?\" rating to each page.",
+  "url": "https://github.com/purewiki/page-feedback",
+  "min_purewiki_version": "0.3.7"
+}
